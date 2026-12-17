@@ -1,25 +1,22 @@
-# Eudaimonia · What changes when you look beyond a single score?
+# Eudaimonia · What can a single score hide?
 
-This project grew out of MIT MAS.S61, *What Is a Better Future?*, taught in
-spring 2025 by Prof. Rosalind W. Picard, Sc.D., and Rev. Nathan Barczi, Ph.D.
+Imagine two weeks with the same average.
 
-In a conversation with Prof. Picard, I started thinking about local maxima
-and minima. A small change can help us out of a rut. The harder question is
-which boundaries we want to protect while making that change. A single
-curve hides the fact that progress in one part of life can come at a cost
-elsewhere. That reminded me of a wellness wheel and led me to develop a
-self-assessment tool for visualizing several dimensions of life together.
+| A sketch on a ten-point scale | Work | Relationships | Rest | Mean |
+| --- | ---: | ---: | ---: | ---: |
+| Week one | 6 | 6 | 6 | 6 |
+| Week two | 9 | 4 | 5 | 6 |
 
-## A reflection you can try on paper
+I would want to see the drop in time with friends before calling the second week a success. That is why I chose the spokes of a wellness wheel for a self-assessment tool. They leave each change in view even when the average stays still.
 
-Imagine finishing more work this month while seeing friends less often.
-A single overall rating could stay flat. Draw separate spokes for work and
-relationships, then add a third area you want to protect, such as rest.
-Mark where each stands today. Pick one small change and write down the
-boundary you will keep. When you revisit the drawing, look at which spokes
-moved together and which pulled in different directions.
+## Where the idea began
 
-This is an illustrative exercise. The public repository preserves the
-motivation for the tool. Its implementation, scoring rules and user data
-are not included. The sketch supports personal reflection and makes no
-claim to measure well-being clinically.
+This project grew out of MIT MAS.S61, *What Is a Better Future?*, taught in spring 2025 by Prof. Rosalind W. Picard, Sc.D., and Rev. Nathan Barczi, Ph.D.
+
+A conversation with Prof. Picard got me thinking about local maxima and minima. A small change can get us out of a rut. What interested me was the boundary we might want to protect while making that change.
+
+## Try it on paper
+
+Draw a spoke for each of three areas you care about. Mark where each stands today. Choose one small experiment for the week and one boundary, such as keeping a regular dinner with a friend. At the end of the week redraw the spokes. Which moved together?
+
+The numbers above are invented for reflection. This public note preserves the motivation and design choice. The implementation, scoring rules and personal data remain outside the repository. The sketch has no clinical interpretation.
